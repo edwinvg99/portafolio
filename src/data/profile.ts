@@ -28,10 +28,6 @@ export const skills: Record<string, string[]> = {
 
 export const experience = [
   {
-    role: 'Fundador y desarrollador Full Stack', org: 'CamMetrics (SaaS propio)', period: '2026 — presente',
-    points: ['SaaS de analítica en tiempo real: web en Next.js, worker 24/7 y PostgreSQL en Railway.', 'Suscripciones con pasarela de pagos, alertas por Telegram, cifrado de credenciales, Sentry y PostHog.'],
-  },
-  {
     role: 'Desarrollador Full Stack y Automatización', org: 'El Derecho Para Todos', period: 'jun. 2025 — presente',
     points: ['CodeLegal: e-commerce de cursos con más de 2.000 usuarios y 3.000 matrículas; migración desde la plataforma anterior sin pérdida de datos.', 'Aula Virtual PGN (concurso de la Procuraduría) y Academia GOBERNAR (diplomados, masterclasses y admisiones).', 'Automatización de procesos internos; despliegues en Railway y Cloudflare.'],
   },

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Edwin Velasquez Giraldo — CV</title>
+  <title>Edwin Velásquez Giraldo — Desarrollador Full Stack — CV</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -58,6 +58,13 @@
     }
     .contact a { color: var(--muted); text-decoration: none; }
     .contact .sep { margin: 0 4px; opacity: 0.55; }
+
+    .headline {
+      text-align: center;
+      font-size: 11pt;
+      font-weight: 600;
+      margin-top: 2px;
+    }
 
     .summary {
       text-align: justify;
@@ -205,25 +212,28 @@
 
     <!-- ═════════════════════ HEADER ═════════════════════ -->
     <header>
-      <h1 class="name">Edwin Velasquez Giraldo</h1>
+      <h1 class="name">Edwin Velásquez Giraldo</h1>
+      <p class="headline">Desarrollador Full Stack · TypeScript · React / Next.js · Node.js · PostgreSQL</p>
       <p class="contact">
-        Medellín, Colombia
+        Medellín, Colombia (remoto o híbrido)
         <span class="sep">|</span>
         +57 304 222 5380
         <span class="sep">|</span>
         <a href="mailto:velasquezgiraldoedwin@gmail.com">velasquezgiraldoedwin@gmail.com</a>
-        <span class="sep">|</span>
-        <a href="https://edwin-portafolio.up.railway.app/">edwin-portafolio.up.railway.app</a>
+        <br />
+        <a href="https://www.linkedin.com/in/edwin-velasquez-693338174/">linkedin.com/in/edwin-velasquez-693338174</a>
         <span class="sep">|</span>
         <a href="https://github.com/edwinvg99">github.com/edwinvg99</a>
+        <span class="sep">|</span>
+        <a href="https://edwin-portafolio.up.railway.app/">edwin-portafolio.up.railway.app</a>
       </p>
 
       <p class="summary">
-        <b>Ingeniero de Software</b> con 4 años desarrollando plataformas web, productos SaaS, sistemas
-        de punto de venta y herramientas a medida que hoy funcionan en producción con usuarios reales.
-        Experiencia de punta a punta: modelo de datos, APIs, interfaz, despliegue y soporte. Integro
-        agentes de IA (Claude Code, Codex, Gemini) en mi flujo de trabajo para entregar más rápido con
-        pruebas y revisión humana.
+        <b>Ingeniero de Software</b> y <b>Desarrollador Full Stack</b> con 4 años construyendo aplicaciones web
+        completas que hoy funcionan en producción con usuarios reales: plataformas e-learning, e-commerce, productos
+        SaaS y sistemas de punto de venta. Trabajo de punta a punta: entiendo el negocio, diseño la base de datos,
+        desarrollo las APIs y la interfaz, despliego y doy soporte. Me adapto rápido a nuevas tecnologías y uso
+        asistentes de IA con pruebas y revisión de código para entregar con calidad.
       </p>
     </header>
 
@@ -232,25 +242,28 @@
       <h2 class="section">Habilidades Técnicas</h2>
       <dl class="skills">
         <dt>Lenguajes</dt>
-        <dd>TypeScript · JavaScript · Python · PowerShell</dd>
+        <dd>TypeScript · JavaScript · Python · SQL · HTML5 · CSS3</dd>
 
         <dt>Front-End</dt>
-        <dd>React · Next.js · Astro · Vite · Tailwind CSS · Remotion</dd>
+        <dd>React · Next.js · Vite · Tailwind CSS · Astro · Diseño responsive</dd>
 
         <dt>Back-End</dt>
-        <dd>Node.js · Express · APIs REST · Workers 24/7 · Serverless · Django · .NET (WPF)</dd>
+        <dd>Node.js · Express · APIs REST · Django · Autenticación (JWT) · Procesos en segundo plano · Serverless</dd>
 
         <dt>Bases de Datos</dt>
-        <dd>PostgreSQL · Prisma · Drizzle · MongoDB · MySQL · Redis · Firebase</dd>
+        <dd>PostgreSQL · MySQL · MongoDB · Redis · Firebase · Prisma · Drizzle</dd>
+
+        <dt>Testing</dt>
+        <dd>Vitest · Playwright / Cypress (E2E) · Pruebas unitarias y de integración</dd>
 
         <dt>Cloud &amp; DevOps</dt>
-        <dd>Railway · Cloudflare (Workers, R2) · Vercel · Docker · Git · GitHub Actions</dd>
+        <dd>Docker · Git · GitHub Actions (CI/CD) · AWS · Cloudflare (Workers, R2) · Railway · Vercel</dd>
 
-        <dt>IA aplicada</dt>
-        <dd>Claude Code · Codex · Gemini (API y Antigravity) · MCP · skills y agentes en bucle · prompt engineering · Ollama</dd>
+        <dt>Otras</dt>
+        <dd>.NET (WPF) · PowerShell · FFmpeg · IA aplicada (Claude Code, Codex, Gemini API, MCP, Ollama)</dd>
 
         <dt>Metodologías</dt>
-        <dd>Scrum · Git Flow · Diseño UX/UI orientado a usuario</dd>
+        <dd>Scrum · Git Flow · Diseño UX/UI · Código limpio y documentación</dd>
       </dl>
     </section>
 
@@ -260,54 +273,27 @@
 
       <div class="entry">
         <div class="entry-row">
-          <span class="entry-title">CamMetrics — SaaS de analítica en tiempo real</span>
-          <span class="entry-meta">Producto propio · 2026 – Actualidad</span>
-        </div>
-        <div class="entry-sub">Fundador &amp; Desarrollador Full Stack</div>
-        <ul class="bullets">
-          <li>Web en Next.js, worker Node.js 24/7 que ingiere eventos por long-polling y PostgreSQL/Prisma en Railway.</li>
-          <li>Suscripciones con pasarela de pagos, alertas por Telegram, cifrado AES-256-GCM y observabilidad (Sentry, PostHog).</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-row">
           <span class="entry-title">El Derecho Para Todos</span>
           <span class="entry-meta">Medellín · jun. 2025 – Actualidad</span>
         </div>
         <div class="entry-sub">Desarrollador Full Stack &amp; Automatización</div>
         <ul class="bullets">
-          <li>CodeLegal: e-commerce de cursos con +2.000 usuarios y +3.000 matrículas; migración desde la plataforma anterior sin pérdida de datos.</li>
-          <li>Aula Virtual PGN (clases, simulacros, panel de seguimiento) y Academia GOBERNAR (diplomados, masterclasses y admisiones).</li>
-          <li>Automatización de procesos internos; despliegues en Railway y Cloudflare R2.</li>
+          <li>Desarrollé y mantengo <b>CodeLegal</b>, e-commerce de cursos con <b>+2.000 usuarios y +3.000 matrículas</b>; lideré la migración desde la plataforma anterior <b>sin pérdida de datos</b>.</li>
+          <li>Construí el <b>Aula Virtual PGN</b> (clases, simulacros y panel de seguimiento para el concurso de la Procuraduría) y la plataforma de <b>Academia GOBERNAR</b> (diplomados, masterclasses y admisiones).</li>
+          <li>Automaticé procesos internos y gestiono los despliegues en Railway y Cloudflare R2.</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="entry-row">
-          <span class="entry-title">Consultoría Digital — Campaña Política Nacional</span>
-          <span class="entry-meta">Colombia · 2025</span>
+          <span class="entry-title">Desarrollador Full Stack Independiente</span>
+          <span class="entry-meta">Remoto · 2022 – 2025</span>
         </div>
-        <div class="entry-sub">Desarrollador Full Stack — Proyecto independiente</div>
+        <div class="entry-sub">Proyectos para empresas y consultoría digital</div>
         <ul class="bullets">
-          <li>Sitios web y landing pages con alcance nacional y alto volumen de tráfico
-              simultáneo.</li>
-          <li>Captura de datos vía formularios integrados con Google Sheets API y
-              procesamiento en tiempo real.</li>
-          <li>Automatización del registro, validación y seguimiento de usuarios a nivel
-              nacional.</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-row">
-          <span class="entry-title">Freelance — Desarrollador Full Stack</span>
-          <span class="entry-meta">Remoto · 2022 – Actualidad</span>
-        </div>
-        <ul class="bullets">
-          <li>Del Campo POS: punto de venta, inventario y tienda online para un restaurante en Bogotá (Next.js, Drizzle, PostgreSQL).</li>
-          <li>Automatización de procesos, generación de reportes e integración de APIs
-              y bases de datos.</li>
+          <li><b>Del Campo POS:</b> punto de venta, inventario y tienda online para un restaurante en Bogotá (Next.js, Drizzle, PostgreSQL).</li>
+          <li><b>Consultoría digital:</b> landing pages y sistemas de registro de alcance nacional integrados con Google Sheets API, con validación y seguimiento automático de usuarios.</li>
+          <li>Sitios web, dashboards, reportes automáticos e integración de APIs y bases de datos para pequeñas empresas.</li>
         </ul>
       </div>
 
@@ -329,25 +315,23 @@
 
       <div class="entry">
         <div class="entry-row">
-          <span class="entry-title"><a href="https://energiaclara.up.railway.app/">Energía Clara — Plataforma educativa del mercado eléctrico</a></span>
-          <span class="entry-meta">2025 – 2026</span>
+          <span class="entry-title">CamMetrics — SaaS de analítica en tiempo real</span>
+          <span class="entry-meta">Desarrollador Full Stack · 2026</span>
         </div>
         <ul class="bullets">
-          <li>Integración con APIs de XM y SIMEM superando geo-restricciones mediante
-              funciones <em>serverless</em>.</li>
-          <li>Chatbot educativo con LLM, evaluaciones y generación de certificados en PDF.</li>
-          <li>Proyecto de grado. Stack: React, Node.js, MongoDB, Gemini API, Cloudflare Workers.</li>
+          <li>Aplicación web en Next.js, proceso Node.js que funciona 24/7 ingiriendo eventos y base de datos PostgreSQL con Prisma, desplegado en Railway.</li>
+          <li>Suscripciones con pasarela de pagos, alertas por Telegram, cifrado de credenciales (AES-256-GCM) y monitoreo con Sentry y PostHog.</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="entry-row">
-          <span class="entry-title">TRUJILLO Studio — Editor de video y motion graphics</span>
-          <span class="entry-meta">2026</span>
+          <span class="entry-title"><a href="https://energiaclara.up.railway.app/">Energía Clara — Plataforma educativa del mercado eléctrico</a></span>
+          <span class="entry-meta">Proyecto de grado · 2025 – 2026</span>
         </div>
         <ul class="bullets">
-          <li>320 plantillas animadas editables, editor de escenas 2.5D y exportación MP4/MOV con canal alfa.</li>
-          <li>Procesamiento de clips con FFmpeg y transcripción local con WhisperX. Stack: React, TypeScript, Remotion, Python.</li>
+          <li>Integración con las APIs de XM y SIMEM, resolviendo restricciones geográficas con funciones <em>serverless</em>.</li>
+          <li>Chatbot educativo con LLM, evaluaciones y certificados en PDF. Stack: React, Node.js, MongoDB, Gemini API, Cloudflare Workers.</li>
         </ul>
       </div>
     </section>
@@ -379,9 +363,9 @@
 
       <ul class="bullets">
         <li><b>Scrum Foundation Professional Certification (SFPC)</b> — CertiProf, abril 2024.</li>
-        <li><b>Ética Profesional (36 h)</b> — COPNIA, 2023.</li>
         <li><b>Oracle Next Education (ONE)</b> — Programa Full Stack, Oracle &amp; Alura Latam, 2022–2023.</li>
-        <li><b>Español:</b> nativo &nbsp;·&nbsp; <b>Inglés:</b> básico (A2) — lectura técnica</li>
+        <li><b>Ética Profesional (36 h)</b> — COPNIA, 2023.</li>
+        <li><b>Español:</b> nativo &nbsp;·&nbsp; <b>Inglés:</b> básico (A2), en formación activa — lectura técnica</li>
       </ul>
     </section>
 

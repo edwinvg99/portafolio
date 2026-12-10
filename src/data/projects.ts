@@ -61,7 +61,7 @@ export const featured: Project[] = [
     name: 'CamMetrics',
     kind: { es: 'SaaS de analítica en tiempo real', en: 'Real-time analytics SaaS' },
     year: '2026',
-    role: { es: 'Fundador · Full Stack', en: 'Founder · Full Stack' },
+    role: { es: 'Desarrollador Full Stack', en: 'Full Stack Developer' },
     summary: {
       es: 'Plataforma SaaS de analítica y estrategia para creadores de contenido en streaming y sus estudios. Un worker escucha eventos 24/7, los guarda y los convierte en ingresos, horarios rentables, fans clave y comparativas entre cuentas.',
       en: 'Analytics & strategy SaaS for live-streaming creators and studios. A 24/7 worker listens to platform events, stores them and turns them into revenue, best time slots, key fans and account comparisons.',
