@@ -26,4 +26,4 @@ Empleo como **Desarrollador Full Stack** (también Web, Front-end/Back-end o Sof
 
 ## Historial
 - **2026-12-10** — CV reescrito para reclutadores; CamMetrics como proyecto (sin rol de fundador). LinkedIn configurado desde cero (titular, acerca de, experiencia, proyectos, educación, certificaciones, idiomas, URL personalizada, portada).
-- **2026-12-11** — Portafolio: enlace de LinkedIn, campaña + freelance unificados, sin nombrar ciudad ni candidato en "El Balón de la Gente" (capturas pixeladas). CV subido a Computrabajo.
+- **2026-12-11** — Portafolio: enlace de LinkedIn, campaña + freelance unificados, sin nombrar ciudad ni candidato en "El Balón de la Gente" (capturas pixeladas). Etiqueta "Disponible · inicio inmediato" en el inicio; Vórtice sin nombrar la herramienta que reemplaza. Computrabajo: CV nuevo por defecto, título y resumen actualizados.
