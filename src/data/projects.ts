@@ -274,8 +274,8 @@ export const more: Project[] = [
     year: '2026',
     role: { es: 'Proyecto personal · .NET', en: 'Personal project · .NET' },
     summary: {
-      es: 'Mi propio reemplazo de DS4Windows: lee el mando físico, aplica perfiles (botones, macros, combos, curvas de sticks) y lo expone como mando virtual Xbox 360 o DualShock 4 a 250–4000 Hz.',
-      en: 'My own DS4Windows replacement: reads the physical controller, applies profiles (buttons, macros, combos, stick curves) and exposes it as a virtual Xbox 360 or DualShock 4 at 250–4000 Hz.',
+      es: 'App propia de remapeo de mandos: lee el mando físico, aplica perfiles (botones, macros, combos, curvas de sticks) y lo expone como mando virtual Xbox 360 o DualShock 4 a 250–4000 Hz.',
+      en: 'My own controller-remapping app: reads the physical controller, applies profiles (buttons, macros, combos, stick curves) and exposes it as a virtual Xbox 360 or DualShock 4 at 250–4000 Hz.',
     },
     highlights: { es: [], en: [] },
     stack: ['.NET 10', 'WPF', 'XInput', 'ViGEmBus', 'HidHide'],
