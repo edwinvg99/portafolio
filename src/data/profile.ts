@@ -10,6 +10,7 @@ export const profile = {
   email: 'velasquezgiraldoedwin@gmail.com',
   whatsapp: 'https://wa.me/573042225380',
   github: 'https://github.com/edwinvg99',
+  linkedin: 'https://www.linkedin.com/in/edwinvelasquezdev/',
   languages: 'Español nativo · Inglés A2 (lectura técnica)',
   summary:
     'Lleva 4 años creando plataformas web, SaaS, puntos de venta y apps de escritorio para clientes reales. ' +
@@ -32,12 +33,8 @@ export const experience = [
     points: ['CodeLegal: e-commerce de cursos con más de 2.000 usuarios y 3.000 matrículas; migración desde la plataforma anterior sin pérdida de datos.', 'Aula Virtual PGN (concurso de la Procuraduría) y Academia GOBERNAR (diplomados, masterclasses y admisiones).', 'Automatización de procesos internos; despliegues en Railway y Cloudflare.'],
   },
   {
-    role: 'Desarrollador Full Stack · Campañas políticas', org: 'Consultoría digital', period: '2025 — 2026',
-    points: ['Landing pages y sistemas de registro a escala nacional integrados con Google Sheets.', '"El Balón de la Gente": concurso ciudadano para una campaña a la Alcaldía de Itagüí.'],
-  },
-  {
-    role: 'Desarrollador Full Stack freelance', org: 'Proyectos independientes', period: '2022 — presente',
-    points: ['Del Campo POS: punto de venta, inventario y tienda online para un restaurante en Bogotá.', 'Sitios, dashboards y automatizaciones para pequeñas empresas.'],
+    role: 'Desarrollador Full Stack independiente', org: 'Proyectos para empresas y consultoría digital (remoto)', period: '2022 — 2025',
+    points: ['Del Campo POS: punto de venta, inventario y tienda online para un restaurante en Bogotá.', 'Consultoría digital: landing pages y sistemas de registro de alcance nacional integrados con Google Sheets API.', 'Sitios web, dashboards, reportes automáticos e integraciones para pequeñas empresas.'],
   },
   {
     role: 'Practicante de Soporte TI', org: 'Algar Tech — SAP SURA', period: '2023',

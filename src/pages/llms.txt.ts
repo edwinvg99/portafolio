@@ -44,6 +44,7 @@ ${more.map(project).join('\n')}
 - Correo: ${profile.email}
 - WhatsApp: ${profile.whatsapp}
 - GitHub: ${profile.github}
+- LinkedIn: ${profile.linkedin}
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };
