@@ -11,11 +11,11 @@ const wa = 'https://wa.me/573042225380?text=' + encodeURIComponent('Hola Edwin, 
     <div class="hero-copy">
       <p class="status reveal reveal-d1">
         <span class="dot" aria-hidden="true"></span>
-        <span class="es-only">Disponible para nuevas oportunidades · inicio inmediato</span><span class="en-only">Open to new opportunities · can start immediately</span>
+        <span class="es-only"><span class="long">Disponible para nuevas oportunidades · </span><span class="short">Disponible · </span>inicio inmediato</span><span class="en-only"><span class="long">Open to new opportunities · </span><span class="short">Available · </span>can start immediately</span>
       </p>
       <p class="hello reveal reveal-d1">
         <span class="es-only">Hola, soy</span><span class="en-only">Hi, I'm</span> <strong>Edwin Velásquez</strong>
-        <span class="role">— <span class="es-only">Desarrollador Full Stack</span><span class="en-only">Full Stack Developer</span></span>
+        <span class="role"><span class="dash">— </span><span class="es-only">Desarrollador Full Stack</span><span class="en-only">Full Stack Developer</span></span>
       </p>
 
       <h1 class="hero-title reveal reveal-d1">
@@ -92,6 +92,13 @@ const wa = 'https://wa.me/573042225380?text=' + encodeURIComponent('Hola Edwin, 
   .status .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 0 rgba(74, 222, 128, .6); animation: pulse 2s infinite; }
   @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, .55); } 70% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); } 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); } }
   @media (prefers-reduced-motion: reduce) { .status .dot { animation: none; } }
+  .status .short { display: none; }
+  @media (max-width: 560px) {
+    .status .long { display: none; }
+    .status .short { display: inline; }
+    .hello .role { display: block; margin-top: 2px; }
+    .hello .dash { display: none; }
+  }
   .hello { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 14px; }
   .hello strong { color: var(--text); font-weight: 600; }
   .role { color: var(--text-dim); }
