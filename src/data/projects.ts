@@ -256,10 +256,10 @@ export const more: Project[] = [
     name: 'El Balón de la Gente',
     kind: { es: 'Campaña digital · concurso ciudadano', en: 'Digital campaign · citizen contest' },
     year: '2026',
-    role: { es: 'Full Stack · campaña Alcaldía de Itagüí', en: 'Full Stack · Itagüí mayoral campaign' },
+    role: { es: 'Full Stack · campaña política local', en: 'Full Stack · local political campaign' },
     summary: {
-      es: 'Landing y sistema de inscripción para un concurso de videos de una campaña a la alcaldía de Itagüí: reglas, mecánica, registro con carga de archivos y panel con exportación.',
-      en: 'Landing page and registration system for a video contest run by a mayoral campaign in Itagüí: rules, mechanics, sign-up with file uploads and an admin panel with export.',
+      es: 'Landing y sistema de inscripción para un concurso de videos de una campaña política local: reglas, mecánica, registro con carga de archivos y panel con exportación.',
+      en: 'Landing page and registration system for a video contest run by a local political campaign: rules, mechanics, sign-up with file uploads and an admin panel with export.',
     },
     highlights: { es: [], en: [] },
     stack: ['HTML/CSS/JS', 'Node.js', 'Express', 'PostgreSQL', 'Multer', 'ExcelJS'],

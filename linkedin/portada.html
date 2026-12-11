@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1584px; height: 396px; overflow: hidden; background: #0c0c0b; }
+  .banner {
+    position: relative; width: 1584px; height: 396px; overflow: hidden;
+    background:
+      radial-gradient(circle at 78% 30%, rgba(255,106,43,0.10), transparent 38%),
+      #0c0c0b;
+    color: #f1efe9; font-family: 'Inter', system-ui, sans-serif;
+  }
+  /* rejilla sutil */
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(241,239,233,0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(241,239,233,0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 35%, #000 100%);
+  }
+  /* bloque de código decorativo a la derecha */
+  .code {
+    position: absolute; right: 64px; top: 104px;
+    font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.75;
+    color: rgba(241,239,233,0.30); white-space: pre;
+  }
+  .code .k { color: rgba(255,106,43,0.75); }
+  .code .s { color: rgba(241,239,233,0.55); }
+  .content { position: absolute; left: 470px; top: 98px; width: 700px; }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace; font-size: 15px; letter-spacing: .16em;
+    text-transform: uppercase; color: #ff6a2b; display: flex; align-items: center; gap: 12px;
+  }
+  .eyebrow::before { content: ""; width: 30px; height: 2px; background: #ff6a2b; }
+  h1 {
+    font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 42px;
+    letter-spacing: -.03em; line-height: 1.04; margin-top: 16px;
+  }
+  h1 .acc { color: #ff6a2b; }
+  .stack { margin-top: 22px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .chip {
+    font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #f1efe9;
+    border: 1px solid rgba(241,239,233,0.18); background: rgba(22,22,21,0.85);
+    padding: 7px 13px; border-radius: 999px;
+  }
+  .url {
+    margin-top: 22px; font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #a9a69d;
+  }
+  .url b { color: #f1efe9; font-weight: 500; }
+  .dot { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #ff6a2b; box-shadow: 0 0 22px rgba(255,106,43,.8); }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="grid"></div>
+    <div class="code"><span class="k">const</span> edwin = {
+  rol: <span class="s">"Full Stack"</span>,
+  stack: [<span class="s">"TS"</span>, <span class="s">"React"</span>, <span class="s">"Node"</span>],
+  db: <span class="s">"PostgreSQL"</span>,
+  enProduccion: <span class="k">true</span>,
+};</div>
+    <span class="dot" style="left:1148px; top:300px"></span>
+    <div class="content">
+      <div class="eyebrow">Desarrollador Full Stack · Medellín</div>
+      <h1>Construyo aplicaciones web<br />que funcionan en <span class="acc">producción</span>.</h1>
+      <div class="stack">
+        <span class="chip">TypeScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Next.js</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">PostgreSQL</span>
+      </div>
+      <div class="url">→ <b>edwin-portafolio.up.railway.app</b></div>
+    </div>
+  </div>
+</body>
+</html>
