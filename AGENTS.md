@@ -19,6 +19,8 @@ Portafolio personal de **Edwin Velásquez Giraldo** (Desarrollador Full Stack, M
 | `public/projects/<slug>/0N.webp` | Capturas de cada proyecto (1440 px de ancho, WebP). |
 | `public/certificados/` | Diplomas y certificados **con datos sensibles ocultos**. |
 | `public/cv.html` → `public/edwinVelasquezCV.pdf` | CV editable en HTML; exportar a PDF A4 de una página tras editarlo. |
+| `busqueda-empleo/README.md` | Registro de la búsqueda de empleo (plataformas, pendientes, historial). No se publica. |
+| `linkedin/` | Portada de LinkedIn (HTML editable → PNG 1584×396). No se publica. |
 
 ## Cómo agregar o editar un proyecto
 
