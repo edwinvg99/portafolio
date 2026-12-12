@@ -247,7 +247,7 @@ export const more: Project[] = [
       ],
     },
     stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', 'Dexie', 'ts-fsrs', 'PWA', 'Cloudflare Workers', 'Vitest'],
-    images: imgs('english-lab', 4),
+    images: imgs('english-lab', 5),
     accent: '#22c55e',
     github: 'https://github.com/edwinvg99/english-lab',
     tags: ['web', 'ai', 'personal'],
