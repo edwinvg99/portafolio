@@ -223,6 +223,36 @@ export const featured: Project[] = [
 
 export const more: Project[] = [
   {
+    slug: 'english-lab',
+    name: 'English Lab',
+    kind: { es: 'App para aprender inglés de trabajo', en: 'App for learning workplace English' },
+    year: '2026',
+    role: { es: 'Proyecto personal · Full Stack', en: 'Personal project · Full Stack' },
+    summary: {
+      es: 'App instalable para aprender inglés de trabajo con métodos respaldados por la investigación: repetición espaciada, mecanografía, dictado, gramática, lectura de documentación real, shadowing con reconocimiento de voz y conversación con IA en escenarios como un standup o una entrevista.',
+      en: 'Installable app for learning workplace English with research-backed methods: spaced repetition, typing drills, dictation, grammar, reading real documentation, shadowing with speech recognition and AI conversation in scenarios like a standup or an interview.',
+    },
+    highlights: {
+      es: [
+        'Repetición espaciada con el algoritmo FSRS (ts-fsrs): cada palabra vuelve justo antes de olvidarla.',
+        'Funciona sin conexión: PWA con todo el progreso en IndexedDB (Dexie), exportable e importable.',
+        'Conversación y corrección de textos con IA a través de un backend propio en Cloudflare Workers: la clave nunca llega al navegador.',
+        '12 módulos, 13 lecciones de gramática A1 → B1, prueba de nivel mensual y pruebas unitarias con Vitest.',
+      ],
+      en: [
+        'Spaced repetition with the FSRS algorithm (ts-fsrs): each word comes back right before you forget it.',
+        'Works offline: PWA with all progress in IndexedDB (Dexie), exportable and importable.',
+        'AI conversation and writing feedback through its own Cloudflare Workers backend: the key never reaches the browser.',
+        '12 modules, 13 A1 → B1 grammar lessons, a monthly level test and unit tests with Vitest.',
+      ],
+    },
+    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', 'Dexie', 'ts-fsrs', 'PWA', 'Cloudflare Workers', 'Vitest'],
+    images: imgs('english-lab', 4),
+    accent: '#22c55e',
+    github: 'https://github.com/edwinvg99/english-lab',
+    tags: ['web', 'ai', 'personal'],
+  },
+  {
     slug: 'calculadoras',
     name: 'Calculadoras TRUJILLO',
     kind: { es: 'Herramientas financieras para Colombia', en: 'Personal-finance tools for Colombia' },
