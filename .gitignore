@@ -10,3 +10,6 @@ claude/
 .gitignore
 # capturas originales sin censurar (contienen datos personales)
 imagenes plataformas/
+
+# búsqueda de empleo: privada, solo local (salarios, respuestas, contactos)
+busqueda-empleo/
