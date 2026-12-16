@@ -11,6 +11,11 @@ const certs = [
     img: '/certificados/diploma-tecnico.webp', l: { es: 'Diploma', en: 'Diploma' },
   },
   {
+    t: { es: 'Python Developer Certification (300 h)', en: 'Python Developer Certification (300 h)' },
+    org: 'freeCodeCamp', date: '2026',
+    url: 'https://www.freecodecamp.org/certification/edwinvg/python-v9', l: { es: 'Verificar', en: 'Verify' },
+  },
+  {
     t: { es: 'Scrum Foundation Professional Certification (SFPC)', en: 'Scrum Foundation Professional Certification (SFPC)' },
     org: 'CertiProf', date: '2024',
     img: '/certificados/scrum-certiprof.webp', l: { es: 'Certificado', en: 'Certificate' },
@@ -71,7 +76,7 @@ const diploma = '/certificados/diploma-ingeniero-software.webp';
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
               </button>
             ) : (
-              <a href={c.pdf} target="_blank" rel="noopener noreferrer" class="lnk-file">
+              <a href={c.pdf ?? c.url} target="_blank" rel="noopener noreferrer" class="lnk-file">
                 <span class="es-only">{c.l.es}</span><span class="en-only">{c.l.en}</span>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
               </a>

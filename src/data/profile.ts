@@ -46,6 +46,7 @@ export const education = [
   'Ingeniero en Software — Tecnológico de Antioquia, Institución Universitaria (graduado el 13 de agosto de 2026). Proyecto de grado: Energía Clara.',
   'Tecnólogo en Sistemas — Tecnológico de Antioquia (2024).',
   'Técnico Profesional en Sistemas — Tecnológico de Antioquia (2023).',
+  'Python Developer Certification (300 h) — freeCodeCamp (diciembre de 2026). Verificable: https://www.freecodecamp.org/certification/edwinvg/python-v9',
   'Scrum Foundation Professional Certification (SFPC) — CertiProf (2024).',
   'Oracle Next Education (ONE), formación Full Stack — Oracle + Alura Latam (2022 — 2023).',
   'Ética Profesional (36 h) — COPNIA (2023).',
